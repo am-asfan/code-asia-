@@ -1,0 +1,46 @@
+/* Phone entrance: sampled from the spline in the design reference (2.8s). */
+@keyframes swing {
+  0.00% { transform: translateX(620.0px) rotate(31.00deg); }
+  2.38% { transform: translateX(504.4px) rotate(29.37deg); }
+  4.76% { transform: translateX(247.1px) rotate(15.34deg); }
+  7.14% { transform: translateX(88.5px) rotate(6.09deg); }
+  9.52% { transform: translateX(22.5px) rotate(2.44deg); }
+  11.90% { transform: translateX(-20.6px) rotate(-0.52deg); }
+  14.29% { transform: translateX(-53.8px) rotate(-3.35deg); }
+  16.67% { transform: translateX(-78.3px) rotate(-5.78deg); }
+  19.05% { transform: translateX(-96.3px) rotate(-7.64deg); }
+  21.43% { transform: translateX(-102.8px) rotate(-8.34deg); }
+  23.81% { transform: translateX(-92.4px) rotate(-7.52deg); }
+  26.19% { transform: translateX(-82.7px) rotate(-6.44deg); }
+  28.57% { transform: translateX(-72.2px) rotate(-4.96deg); }
+  30.95% { transform: translateX(-57.3px) rotate(-3.35deg); }
+  33.33% { transform: translateX(-37.2px) rotate(-1.60deg); }
+  35.71% { transform: translateX(-19.0px) rotate(0.00deg); }
+  38.10% { transform: translateX(-4.6px) rotate(1.42deg); }
+  40.48% { transform: translateX(8.8px) rotate(2.82deg); }
+  42.86% { transform: translateX(20.5px) rotate(4.04deg); }
+  45.24% { transform: translateX(29.6px) rotate(4.96deg); }
+  47.62% { transform: translateX(36.0px) rotate(5.54deg); }
+  50.00% { transform: translateX(40.3px) rotate(5.87deg); }
+  52.38% { transform: translateX(42.9px) rotate(6.01deg); }
+  54.76% { transform: translateX(44.4px) rotate(6.02deg); }
+  57.14% { transform: translateX(45.3px) rotate(5.96deg); }
+  59.52% { transform: translateX(45.2px) rotate(5.74deg); }
+  61.90% { transform: translateX(44.0px) rotate(5.39deg); }
+  64.29% { transform: translateX(41.7px) rotate(4.97deg); }
+  66.67% { transform: translateX(38.2px) rotate(4.52deg); }
+  69.05% { transform: translateX(32.8px) rotate(4.02deg); }
+  71.43% { transform: translateX(25.4px) rotate(3.43deg); }
+  73.81% { transform: translateX(17.6px) rotate(2.83deg); }
+  76.19% { transform: translateX(10.8px) rotate(2.27deg); }
+  78.57% { transform: translateX(6.3px) rotate(1.80deg); }
+  80.95% { transform: translateX(3.5px) rotate(1.40deg); }
+  83.33% { transform: translateX(1.8px) rotate(1.05deg); }
+  85.71% { transform: translateX(0.8px) rotate(0.75deg); }
+  88.10% { transform: translateX(0.0px) rotate(0.51deg); }
+  90.48% { transform: translateX(-0.5px) rotate(0.34deg); }
+  92.86% { transform: translateX(-0.6px) rotate(0.22deg); }
+  95.24% { transform: translateX(-0.4px) rotate(0.15deg); }
+  97.62% { transform: translateX(-0.1px) rotate(0.08deg); }
+  100.00% { transform: translateX(0.0px) rotate(0.00deg); }
+}
