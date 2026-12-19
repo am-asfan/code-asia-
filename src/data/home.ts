@@ -15,7 +15,7 @@ export const hero = {
   titleAccent: "Software Company CODE ASIA",
   text: '"To deliver innovative and reliable software solutions that empower businesses to thrive in a digital world."',
   primary: { label: "Our Software", href: "#menu" },
-  secondary: { label: "Appoiment", href: "#book-a-table" },
+  secondary: { label: "Contact Us", href: "#contact" },
   videoUrl: "https://www.youtube.com/",
   image: img("hero.jpg", 4579, 3053, "Team meeting around a table in a bright office"),
 };
@@ -120,23 +120,6 @@ export const whyUs: SectionTitle & { items: WhyUsItem[] } = {
   ],
 };
 
-export const appointment = {
-  eyebrow: "Appoiment",
-  title: "Book a Appoiment",
-  action: "/forms/book-a-table.php",
-  fields: [
-    { name: "name", type: "text", placeholder: "Your Name" },
-    { name: "email", type: "email", placeholder: "Your Email" },
-    { name: "phone", type: "text", placeholder: "Your Phone" },
-    { name: "date", type: "text", placeholder: "Date" },
-    { name: "time", type: "text", placeholder: "Time" },
-    { name: "people", type: "number", placeholder: "# of people" },
-  ] satisfies FormField[],
-  submit: "Book a Appoiment",
-  success:
-    "Your booking request was sent. We will call back or send an Email to confirm your reservation. Thank you!",
-};
-
 export const testimonials: SectionTitle & { items: Testimonial[] } = {
   eyebrow: "Reviews from our clients",
   title: "What they're saying about us",
@@ -188,12 +171,14 @@ export const contact = {
   phoneLabel: "Call:",
   mapSrc:
     "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12097.433213460943!2d-74.0062269!3d40.7101282!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xb89d1fe6bc499443!2sDowntown+Conference+Center!5e0!3m2!1smk!2sbg!4v1539943755621",
-  action: "/forms/contact.php",
+  /** Receives the contact form: +94 711 868 818. */
+  whatsApp: "94711868818",
   fields: [
-    { name: "name", type: "text", placeholder: "Your Name" },
-    { name: "email", type: "email", placeholder: "Your Email" },
-    { name: "subject", type: "text", placeholder: "Subject", span: "full" },
+    { name: "name", label: "Name", type: "text", placeholder: "Your Name" },
+    { name: "email", label: "Email", type: "email", placeholder: "Your Email" },
+    { name: "subject", label: "Subject", type: "text", placeholder: "Subject", span: "full" },
   ] satisfies FormField[],
   submit: "Send Message",
-  success: "Your message has been sent. Thank you!",
+  success: "WhatsApp has opened with your message. Press Send there to finish.",
+  retry: "Open WhatsApp again",
 };

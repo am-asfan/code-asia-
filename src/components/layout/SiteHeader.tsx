@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ButtonLink } from "@/components/ui/Button";
-import { appointmentLink, mainNav, site } from "@/data/site";
+import { contactLink, mainNav, site } from "@/data/site";
 
 /** Same behaviour as the original navbar: scroll-spy highlight, mobile toggle, header changes after 100px. */
 export function SiteHeader() {
@@ -80,13 +80,13 @@ export function SiteHeader() {
               </Link>
             );
           })}
-          <ButtonLink href={appointmentLink.href} onClick={() => setOpen(false)} className="mt-2 lg:!hidden">
-            {appointmentLink.label}
+          <ButtonLink href={contactLink.href} onClick={() => setOpen(false)} className="mt-2 lg:!hidden">
+            {contactLink.label}
           </ButtonLink>
         </nav>
 
-        <ButtonLink href={appointmentLink.href} className="ml-auto max-lg:hidden">
-          {appointmentLink.label}
+        <ButtonLink href={contactLink.href} className="ml-auto max-lg:hidden">
+          {contactLink.label}
         </ButtonLink>
 
         <button

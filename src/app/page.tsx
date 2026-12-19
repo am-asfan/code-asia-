@@ -3,7 +3,6 @@ import { Footer } from "@/components/layout/Footer";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Topbar } from "@/components/layout/Topbar";
 import { About } from "@/components/sections/About";
-import { Appointment } from "@/components/sections/Appointment";
 import { Contact } from "@/components/sections/Contact";
 import { Hero } from "@/components/sections/Hero";
 import { Projects } from "@/components/sections/Projects";
@@ -30,7 +29,6 @@ export default function Home() {
         <Projects />
         <Values />
         <WhyUs />
-        <Appointment />
         <Testimonials />
         <Contact />
       </main>

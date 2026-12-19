@@ -3,7 +3,7 @@ export interface LinkItem {
   href: string;
 }
 
-export type SocialIcon = "twitter" | "facebook" | "instagram" | "skype" | "linkedin";
+export type SocialIcon = "facebook" | "instagram" | "linkedin";
 
 export interface SocialLink {
   icon: SocialIcon;
@@ -47,6 +47,8 @@ export interface Testimonial {
 export interface FormField {
   name: string;
   type: "text" | "email" | "number";
+  /** Shown before the value in the WhatsApp message. */
+  label: string;
   placeholder: string;
   /** Take the full row instead of half. */
   span?: "full";

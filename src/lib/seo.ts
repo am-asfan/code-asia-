@@ -1,8 +1,17 @@
 import { footer, site, socialLinks } from "@/data/site";
 import { about } from "@/data/home";
 
-/** Public origin, e.g. https://example.com. Canonical URLs are only emitted when it is set. */
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") || undefined;
+/**
+ * Vercel sets these during the build. Only the production deployment gets a public address;
+ * preview deployments stay out of search engines.
+ */
+const vercelUrl =
+  process.env.VERCEL_ENV === "production" && process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : undefined;
+
+/** Public origin, e.g. https://example.com. Canonical URLs are only emitted when it is known. */
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") || vercelUrl;
 export const baseUrl = siteUrl ?? "http://localhost:3000";
 
 /** The original page title, unchanged. */

@@ -1,8 +1,5 @@
 import type { NextConfig } from "next";
 
-/** Origin of the PHP host that serves the original /forms/*.php handlers. Read at build time. */
-const formsOrigin = process.env.FORMS_BACKEND_URL?.replace(/\/+$/, "");
-
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
@@ -15,9 +12,6 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [{ source: "/index.html", destination: "/", statusCode: 301 }];
-  },
-  async rewrites() {
-    return formsOrigin ? [{ source: "/forms/:path*", destination: `${formsOrigin}/forms/:path*` }] : [];
   },
 };
 

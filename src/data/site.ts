@@ -2,7 +2,6 @@ import type { LinkItem, SocialLink } from "@/types/content";
 
 /**
  * Business details, copied verbatim from the original index.html.
- * Spelling (e.g. "Appoiment") is intentionally unchanged.
  */
 export const site = {
   name: "CODE ASIA",
@@ -20,19 +19,12 @@ export const mainNav: LinkItem[] = [
   { label: "Contact", href: "#contact" },
 ];
 
-export const appointmentLink: LinkItem = { label: "Appoiment", href: "#book-a-table" };
+export const contactLink: LinkItem = { label: "Contact Us", href: "#contact" };
 
-const linkedIn = "https://www.linkedin.com/in/code-asia";
-const facebook = "https://www.facebook.com/share/1AdZbrMy1b/?mibextid=wwXIfr";
-const instagram = "https://www.instagram.com/code_asia?igsh=c2E0OTd5cHhjaWg0";
-
-/** Icon/destination pairs match the original footer, including the Twitter and Skype icons. */
 export const socialLinks: SocialLink[] = [
-  { icon: "twitter", label: "LinkedIn", href: linkedIn },
-  { icon: "facebook", label: "Facebook", href: facebook },
-  { icon: "instagram", label: "Instagram", href: instagram },
-  { icon: "skype", label: "Facebook", href: facebook },
-  { icon: "linkedin", label: "LinkedIn", href: linkedIn },
+  { icon: "facebook", label: "Facebook", href: "https://www.facebook.com/share/1DnbtswaGP/?mibextid=wwXIfr" },
+  { icon: "instagram", label: "Instagram", href: "https://www.instagram.com/code_asia?gwpx=c2E0OTd5cHhjaWg0" },
+  { icon: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/company/codeasiasl/" },
 ];
 
 export const footer = {
