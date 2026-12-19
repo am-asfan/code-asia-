@@ -55,6 +55,7 @@ export function Contact() {
           <div data-a="up" style={{ "--d": "0.3s" } as React.CSSProperties} className="mt-8">
             <WhatsAppForm
               number={contact.whatsApp}
+              heading={contact.whatsAppHeading}
               fields={contact.fields}
               textarea={{ name: "message", label: "Message", placeholder: "Message", rows: 6 }}
               submit={contact.submit}

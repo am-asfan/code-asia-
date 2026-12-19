@@ -6,6 +6,8 @@ import type { FormField } from "@/types/content";
 interface WhatsAppFormProps {
   /** Receiving number in international format, digits only. */
   number: string;
+  /** Title line of the WhatsApp message. */
+  heading: string;
   fields: FormField[];
   textarea: { name: string; label: string; placeholder: string; rows: number };
   submit: string;
@@ -17,8 +19,10 @@ interface WhatsAppFormProps {
 const control =
   "w-full rounded-full border border-[#bcd0d6] bg-white px-6 text-base text-ink shadow-sm transition placeholder:text-muted focus:border-brand focus:outline-none focus-visible:ring-2 focus-visible:ring-brand/30";
 
+const DIVIDER = "--------------------";
+
 /** Opens a WhatsApp chat with the form details filled in. The visitor presses Send in WhatsApp. */
-export function WhatsAppForm({ number, fields, textarea, submit, success, retry }: WhatsAppFormProps) {
+export function WhatsAppForm({ number, heading, fields, textarea, submit, success, retry }: WhatsAppFormProps) {
   const uid = useId();
   const [sentUrl, setSentUrl] = useState<string>();
   const chatUrl = `https://wa.me/${number}`;
@@ -26,9 +30,16 @@ export function WhatsAppForm({ number, fields, textarea, submit, success, retry 
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
-    const text = [...fields.map(({ name, label }) => ({ name, label })), textarea]
-      .map(({ name, label }) => `*${label}:* ${String(data.get(name) ?? "").trim()}`)
-      .join("\n");
+    const value = (name: string) => String(data.get(name) ?? "").trim();
+    // *text* is bold in WhatsApp.
+    const text = [
+      `*${heading}*`,
+      DIVIDER,
+      ...fields.map(({ name, label }) => `*${label}:* ${value(name)}`),
+      DIVIDER,
+      `*${textarea.label}:*`,
+      value(textarea.name),
+    ].join("\n");
     const url = `${chatUrl}?text=${encodeURIComponent(text)}`;
     window.open(url, "_blank", "noopener,noreferrer");
     setSentUrl(url);
